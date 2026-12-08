@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Diamond — салон красоты, Дорогомилово (демо GLIS)</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f0f12">
+
+<style>:root{--bg:#0f0f12;--ink:#f4efe6;--acc:#c9a45c;--acc2:#8a6f3a;--soft:#1b1b21;--on-acc:#111111;--line:rgba(255,255,255,.18)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;position:relative;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;font-family:Georgia,"Times New Roman",serif;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,8vw,3.8rem)} h2{font-size:clamp(1.6rem,5vw,2.2rem)} h3{font-size:1.15rem;font-family:inherit}
+a{color:inherit} p{margin:0 0 1em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;z-index:10000}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+header.top{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{font-family:Georgia,serif;font-weight:700;font-size:1.2rem;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--acc);background:var(--acc);color:var(--on-acc);cursor:pointer;font-size:1rem;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.sm{min-height:44px;padding:0 16px}
+.hero{position:relative;overflow:hidden;padding:48px 0 56px;background:linear-gradient(135deg,var(--soft),var(--bg) 70%)}
+.hero .art{position:absolute;right:-30px;bottom:-30px;width:min(60vw,360px);color:var(--acc);opacity:.18;pointer-events:none}
+.eyebrow{display:inline-block;font-size:.9rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);opacity:.8;margin-bottom:12px}
+.lead{font-size:1.2rem;max-width:34em}
+.rating{display:inline-flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;margin:6px 0 18px;font-weight:600}
+.rating .st{color:var(--acc);display:inline-flex}
+.rating small{font-weight:400;opacity:.8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.badges li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.95rem}
+section{padding:52px 0}
+section.alt{background:var(--soft)}
+.grid{display:grid;gap:16px}
+@media(min-width:720px){.grid.g2{grid-template-columns:1fr 1fr}.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px}
+.alt .card{background:var(--bg)}
+.card h3{margin-bottom:.7em}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+ul.list li:last-child{border:0}
+ul.list .pr{font-weight:700;white-space:nowrap}
+ul.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+ul.chips li{background:var(--soft);border-radius:999px;padding:7px 14px;font-size:.97rem}
+.alt ul.chips li{background:var(--bg);border:1px solid var(--line)}
+blockquote{margin:0;display:flex;flex-direction:column;height:100%}
+blockquote p{font-size:1.02rem}
+blockquote footer{margin-top:auto;font-size:.92rem;opacity:.85}
+.note{font-size:.92rem;opacity:.8}
+.info{display:grid;gap:14px}
+.row{display:flex;gap:14px;align-items:flex-start}
+.row .ic{color:var(--ink);flex:none;margin-top:2px;opacity:.85}
+table.hours{border-collapse:collapse}
+table.hours th,table.hours td{text-align:left;padding:3px 18px 3px 0;font-weight:500}
+form.req{display:grid;gap:14px;max-width:520px}
+form.req label.f{display:grid;gap:6px;font-weight:600}
+form.req input[type=text],form.req input[type=tel]{min-height:48px;border-radius:12px;border:2px solid var(--line);padding:0 14px;font:inherit;background:var(--bg);color:var(--ink)}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;font-weight:400}
+.consent input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:var(--acc)}
+#fmsg{font-weight:600;min-height:1.5em}
+footer.site{padding:36px 0 110px;border-top:1px solid var(--line);font-size:.95rem}
+footer.site .wrap{display:grid;gap:10px}
+footer.site a{margin-right:14px}
+mark.ph{background:#ffe27a;color:#222;padding:1px 6px;border-radius:4px;font-weight:700}
+.legal{opacity:.9}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:8px;padding:8px 12px;background:var(--bg);border-top:1px solid var(--line)}
+.sticky .btn{flex:1;min-height:48px}
+@media(min-width:900px){.sticky{display:none}footer.site{padding-bottom:36px}}
+#ck{position:fixed;left:12px;right:12px;bottom:72px;z-index:70;max-width:640px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:14px;padding:14px 16px;display:none;gap:12px;align-items:center;flex-wrap:wrap;box-shadow:0 8px 30px rgba(0,0,0,.3);font-size:.95rem}
+#ck.show{display:flex}
+#ck a{color:var(--bg)}
+#ck button{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--acc);color:var(--on-acc);font-weight:700;font:inherit;cursor:pointer}
+@media(min-width:900px){#ck{bottom:16px}}
+html.shot .sticky,html.shot #ck{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+body::after{content:'';position:absolute;inset:0;z-index:2147483000;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27340%27 height=%27220%27%3E%3Ctext x=%27170%27 y=%27118%27 text-anchor=%27middle%27 transform=%27rotate%28-28 170 110%29%27 font-family=%27Arial%2CHelvetica%2Csans-serif%27 font-weight=%27700%27 font-size=%2730%27 letter-spacing=%272%27 fill=%27rgba%28255%2C255%2C255%2C0.17%29%27 stroke=%27rgba%280%2C0%2C0%2C0.18%29%27 stroke-width=%270.6%27%3E%D0%94%D0%95%D0%9C%D0%9E %C2%B7 GLIS%3C/text%3E%3C/svg%3E");background-repeat:repeat}
+html::before{content:'';position:fixed;inset:0;z-index:2147483001;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27340%27 height=%27220%27%3E%3Ctext x=%27170%27 y=%27118%27 text-anchor=%27middle%27 transform=%27rotate%28-28 170 110%29%27 font-family=%27Arial%2CHelvetica%2Csans-serif%27 font-weight=%27700%27 font-size=%2730%27 letter-spacing=%272%27 fill=%27rgba%28255%2C255%2C255%2C0.17%29%27 stroke=%27rgba%280%2C0%2C0%2C0.18%29%27 stroke-width=%270.6%27%3E%D0%94%D0%95%D0%9C%D0%9E %C2%B7 GLIS%3C/text%3E%3C/svg%3E");background-repeat:repeat;background-position:110px 70px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="top"><div class="wrap"><a class="brand" href="#top">Black Diamond</a><a class="btn sm" href="tel:+79995917571" aria-label="Позвонить: +7 999 591-75-71"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg><span>Позвонить</span></a></div></header>
+<main id="main">
+<div class="hero" id="top"><svg class="art" viewBox="0 0 200 200" role="presentation" aria-hidden="true"><path d="M60 40h80l34 42-74 92L26 82z" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/><path d="M26 82h148M82 40l-16 42 34 92 34-92-16-42" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/></svg>
+<div class="wrap" style="position:relative">
+<span class="eyebrow">Салон красоты · Дорогомилово</span>
+<h1>Black Diamond</h1>
+<p class="lead">Парикмахерские услуги, маникюр, косметология и оформление бровей и ресниц.</p>
+<div class="rating" role="img" aria-label="Рейтинг 4,8 из 5 по 125 оценкам на 2ГИС"><span class="st" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.8 1.5 7.1L12 17.7 5.7 21.3l1.5-7.1L1.8 9.4l7.2-.8z"/></svg><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.8 1.5 7.1L12 17.7 5.7 21.3l1.5-7.1L1.8 9.4l7.2-.8z"/></svg><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.8 1.5 7.1L12 17.7 5.7 21.3l1.5-7.1L1.8 9.4l7.2-.8z"/></svg><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.8 1.5 7.1L12 17.7 5.7 21.3l1.5-7.1L1.8 9.4l7.2-.8z"/></svg><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.8 1.5 7.1L12 17.7 5.7 21.3l1.5-7.1L1.8 9.4l7.2-.8z"/></svg></span><span>4,8</span><small>125 оценок · 2ГИС</small></div>
+<div class="cta"><a class="btn" href="tel:+79995917571"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg> Позвонить</a><a class="btn ghost" href="https://wa.me/79162329542" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.45-.7-1.7-.8s-.4-.12-.55.12-.63.8-.78.96-.28.18-.53.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.72-1.33a.45.45 0 0 0-.02-.43c-.06-.12-.55-1.33-.76-1.82s-.4-.4-.55-.4h-.47a.9.9 0 0 0-.66.3 2.8 2.8 0 0 0-.86 2.07 4.9 4.9 0 0 0 1 2.6 11.1 11.1 0 0 0 4.3 3.8c1.6.7 2.2.75 3 .63a2.5 2.5 0 0 0 1.65-1.17 2 2 0 0 0 .14-1.17c-.06-.1-.22-.16-.47-.28z"/></svg> WhatsApp</a></div>
+<ul class="badges"><li>Женская стрижка от 3 500 ₽</li><li>Мужская стрижка от 2 500 ₽</li><li>Wi-Fi для клиентов</li></ul>
+</div></div>
+
+<section aria-labelledby="h-svc"><div class="wrap"><h2 id="h-svc">Услуги и цены</h2><div class="grid g2"><div class="card"><h3>Парикмахерские услуги</h3><ul class="list"><li><span>Женская стрижка</span><span class="pr">от 3 500 ₽</span></li><li><span>Мужская стрижка</span><span class="pr">от 2 500 ₽</span></li><li><span>Кератиновое выпрямление</span></li><li><span>Сложное окрашивание</span></li><li><span>Ботокс волос</span></li><li><span>Плетение кос</span></li><li><span>Свадебные и вечерние причёски</span></li></ul></div><div class="card"><h3>Ногти</h3><ul class="list"><li><span>Гель-лак</span></li><li><span>Аппаратный маникюр</span></li><li><span>Японский маникюр</span></li><li><span>Мужской маникюр</span></li><li><span>Детский маникюр</span></li><li><span>Наращивание гелем</span></li><li><span>Парафиновые ванночки</span></li><li><span>Женский педикюр</span></li><li><span>Мужской педикюр</span></li></ul></div><div class="card"><h3>Косметология</h3><ul class="list"><li><span>Лазерная косметология</span></li><li><span>Чистка лица</span></li><li><span>Массаж лица</span></li></ul></div><div class="card"><h3>Ресницы и брови</h3><ul class="list"><li><span>Наращивание ресниц</span></li><li><span>Ламинирование ресниц</span></li><li><span>Окрашивание ресниц</span></li><li><span>Коррекция бровей</span></li><li><span>Окрашивание бровей</span></li><li><span>Ламинирование бровей</span></li></ul></div></div>
+<p class="note" style="margin-top:14px">Список услуг и цены указаны по данным карточки организации (2ГИС (карточка организации), rting) на 08.12.2026. Актуальный прайс уточняйте по телефону.</p></div></section>
+
+<section class="alt" aria-labelledby="h-fact"><div class="wrap"><h2 id="h-fact">Удобства</h2><ul class="chips"><li>Wi-Fi для клиентов</li><li>Оплата картой, наличными, переводом и по QR-коду</li><li>Метро Киевская — 310 м</li></ul></div></section>
+
+<section aria-labelledby="h-rev"><div class="wrap"><h2 id="h-rev">Отзывы клиентов</h2>
+<div class="grid g3"><div class="card"><blockquote><p>«Очень боялась лазерной эпиляции зоны бикини, но процедура прошла практически безболезненно, результат впечатляющий, никаких раздражений и врастающих волос. Спасибо!»</p><footer>— Алиса Артамонычева, отзыв на 2ГИС</footer></blockquote></div><div class="card"><blockquote><p>«Порадовал маникюр, всё сделали аккуратно и качественно, плюс выбор цветов большой. Буду возвращаться!»</p><footer>— Альбина Гаршина, отзыв на 2ГИС</footer></blockquote></div><div class="card"><blockquote><p>«Не могу нарадоваться результату после лазерной эпиляции ног. Кожа стала гладкой и мягкой, волосы практически перестали расти.»</p><footer>— Люба Евстюхина, отзыв на 2ГИС</footer></blockquote></div></div>
+<p class="note" style="margin-top:14px">Отзывы приведены дословно с публичной страницы организации. <a href="https://2gis.ru/moscow/firm/70000001086768443/tab/reviews" rel="noopener">Все отзывы</a></p></div></section>
+
+<section class="alt" aria-labelledby="h-contact"><div class="wrap grid g2">
+<div><h2 id="h-contact">Как нас найти</h2><div class="info">
+<div class="row"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span><div><strong>Москва, Большая Дорогомиловская улица, 1, 1 этаж, подъезд 1</strong><br>Дорогомилово, 121059</div></div>
+<div class="row"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span><div><strong>Рядом:</strong> Киевская — 310 м</div></div>
+<div class="row"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l4 2.3-.8 1.3L11 13V7z"/></svg></span><div><strong>Часы работы</strong><table class="hours"><tr><th scope='row'>Ежедневно</th><td>10:00–22:00</td></tr></table></div></div>
+<div class="row"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></span><div><strong>Телефон:</strong> <a href="tel:+79995917571">+7 999 591-75-71</a>, <a href="tel:+79162329542">+7 916 232-95-42</a></div></div>
+<div class="cta"><a class="btn sm" href="https://yandex.ru/maps/?ll=37.564594%2C55.745192&amp;pt=37.564594%2C55.745192&amp;z=17&amp;l=map" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Открыть в Яндекс Картах</a> <a class="btn sm ghost" href="https://yandex.ru/maps/?rtext=~55.745192%2C37.564594&amp;rtt=auto" rel="noopener">Построить маршрут</a></div>
+<p class="note">Карточка в 2ГИС: <a href="https://2gis.ru/moscow/firm/70000001086768443" rel="noopener">https://2gis.ru/moscow/firm/70000001086768443</a></p>
+</div></div>
+<div><h2>Заказать звонок</h2>
+<form class="req" id="req" novalidate>
+<label class="f" for="nm">Имя<input id="nm" name="name" type="text" autocomplete="name" required></label>
+<label class="f" for="ph">Телефон<input id="ph" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7" required></label>
+<label class="consent"><input type="checkbox" id="cs" name="consent" required><span>Я даю согласие на обработку моих персональных данных (имя, телефон) в соответствии с <a href="privacy.html">Политикой конфиденциальности</a> и Федеральным законом № 152-ФЗ.</span></label>
+<button class="btn" type="submit">Отправить заявку</button>
+<div id="fmsg" role="status" aria-live="polite"></div>
+</form>
+<p class="note">Это демонстрационная форма: в демо-версии заявки никуда не отправляются.</p>
+</div></div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+<div class="legal"><strong>Black Diamond</strong> · {юр. лицо / ИП}: <mark class="ph">[ЗАПОЛНИТЬ]</mark> · ИНН: <mark class="ph">[ЗАПОЛНИТЬ]</mark> · ОГРН/ОГРНИП: <mark class="ph">[ЗАПОЛНИТЬ]</mark></div>
+<div><a href="privacy.html">Политика конфиденциальности</a><a href="https://2gis.ru/moscow/firm/70000001086768443" rel="noopener">Карточка в 2ГИС</a><a href="https://yandex.ru/maps/?ll=37.564594%2C55.745192&amp;pt=37.564594%2C55.745192&amp;z=17&amp;l=map" rel="noopener">Яндекс Карты</a></div>
+<div class="note">Демо-версия сайта подготовлена веб-студией GLIS на основе открытых данных (2ГИС (карточка организации), rting), сверка 08.12.2026. Не является публичной офертой.</div>
+</div></footer>
+
+<div class="sticky"><a class="btn" href="tel:+79995917571"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg> Позвонить</a><a class="btn ghost" href="https://wa.me/79162329542" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.45-.7-1.7-.8s-.4-.12-.55.12-.63.8-.78.96-.28.18-.53.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.72-1.33a.45.45 0 0 0-.02-.43c-.06-.12-.55-1.33-.76-1.82s-.4-.4-.55-.4h-.47a.9.9 0 0 0-.66.3 2.8 2.8 0 0 0-.86 2.07 4.9 4.9 0 0 0 1 2.6 11.1 11.1 0 0 0 4.3 3.8c1.6.7 2.2.75 3 .63a2.5 2.5 0 0 0 1.65-1.17 2 2 0 0 0 .14-1.17c-.06-.1-.22-.16-.47-.28z"/></svg> WhatsApp</a></div>
+<div id="ck" role="dialog" aria-label="Уведомление о cookie"><span>Сайт использует файлы cookie для корректной работы. Продолжая пользоваться сайтом, вы соглашаетесь с этим. <a href="privacy.html#cookie">Подробнее</a></span><button type="button" id="ckb">Понятно</button></div>
+<script>
+(function(){var k='glis_ck_black-diamond',b=document.getElementById('ck');try{if(!localStorage.getItem(k))b.classList.add('show');}catch(e){b.classList.add('show');}
+document.getElementById('ckb').onclick=function(){try{localStorage.setItem(k,'1')}catch(e){}b.classList.remove('show')};
+document.getElementById('req').addEventListener('submit',function(e){e.preventDefault();var m=document.getElementById('fmsg');
+if(!document.getElementById('nm').value.trim()||!document.getElementById('ph').value.trim()){m.textContent='Заполните имя и телефон.';return}
+if(!document.getElementById('cs').checked){m.textContent='Для отправки необходимо согласие на обработку персональных данных.';return}
+m.textContent='Демо-версия: заявка не отправлена.';});})();
+</script>
+
+<script>
+(function(){var css="url(\"data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27340%27 height=%27220%27%3E%3Ctext x=%27170%27 y=%27118%27 text-anchor=%27middle%27 transform=%27rotate%28-28 170 110%29%27 font-family=%27Arial%2CHelvetica%2Csans-serif%27 font-weight=%27700%27 font-size=%2730%27 letter-spacing=%272%27 fill=%27rgba%28255%2C255%2C255%2C0.17%29%27 stroke=%27rgba%280%2C0%2C0%2C0.18%29%27 stroke-width=%270.6%27%3E%D0%94%D0%95%D0%9C%D0%9E %C2%B7 GLIS%3C/text%3E%3C/svg%3E\")";
+function add(){if(document.getElementById('glis-wm'))return;var d=document.createElement('div');d.id='glis-wm';d.setAttribute('aria-hidden','true');
+d.style.cssText='position:absolute;left:0;top:0;width:100%;height:'+Math.max(document.body.scrollHeight,innerHeight)+'px;z-index:2147483000;pointer-events:none;background-image:'+css+';background-repeat:repeat';document.body.appendChild(d);}
+function fit(){var d=document.getElementById('glis-wm');if(d)d.style.height=Math.max(document.body.scrollHeight,innerHeight)+'px';}
+add();addEventListener('load',function(){fit()});addEventListener('resize',fit);setInterval(function(){add();fit()},1500);
+new MutationObserver(function(){add()}).observe(document.body,{childList:true,subtree:false});})();
+</script>
+</body>
+</html>
